@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: mailto:security@paxeer.com
+    about: Please report security vulnerabilities via email, not GitHub issues
+  - name: Documentation
+    url: https://docs.paxeer.com/options
+    about: Check out our documentation for usage guides
+  - name: Discord
+    url: https://discord.gg/paxeer
+    about: Join our Discord for general questions and discussions

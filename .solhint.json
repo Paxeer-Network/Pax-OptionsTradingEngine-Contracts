@@ -1,0 +1,33 @@
+{
+  "extends": "solhint:recommended",
+  "plugins": ["prettier"],
+  "rules": {
+    "compiler-version": ["error", "^0.8.20"],
+    "func-visibility": ["warn", { "ignoreConstructors": true }],
+    "max-line-length": ["warn", 120],
+    "not-rely-on-time": "off",
+    "reason-string": ["warn", { "maxLength": 64 }],
+    "constructor-syntax": "error",
+    "quotes": ["error", "double"],
+    "no-inline-assembly": "off",
+    "no-empty-blocks": "off",
+    "no-unused-vars": "warn",
+    "state-visibility": "error",
+    "var-name-mixedcase": "warn",
+    "func-name-mixedcase": "warn",
+    "imports-on-top": "error",
+    "ordering": "warn",
+    "visibility-modifier-order": "error",
+    "prettier/prettier": "error",
+    "avoid-low-level-calls": "off",
+    "avoid-call-value": "off",
+    "check-send-result": "error",
+    "avoid-tx-origin": "error",
+    "reentrancy": "error",
+    "mark-callable-contracts": "off",
+    "code-complexity": ["warn", 7],
+    "function-max-lines": ["warn", 50],
+    "max-states-count": ["warn", 20],
+    "no-complex-fallback": "error"
+  }
+}

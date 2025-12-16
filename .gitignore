@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+/lib
+
+.env
+# Testing and Coverage
+/coverage
+/coverage.json
+nyc_output/
+
+# IDE/OS specific files
+.DS_Store
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

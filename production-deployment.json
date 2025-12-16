@@ -1,0 +1,32 @@
+{
+  "network": "paxeer-network",
+  "chainId": 229,
+  "deployedAt": "2025-12-16T10:09:43.513Z",
+  "deployer": "0xbf5d02855F00DD2c5f66013EF107E9CD921A2319",
+  "isProduction": true,
+  "contracts": {
+    "settlementToken": "0xb74737f617A7a6aC0699A9c668a23FFFd96f67e4",
+    "priceOracle": "0x740e4530CF39803365e180724Fda771325569d4c",
+    "volatilityOracle": "0x0ADFb01caF9c561E8ED6E65997214c055037739E",
+    "tokenRegistry": "0x2561880e5722801d5F0213B960f9Ea06B1A765fA",
+    "collateralManager": "0xFF87f2ECb62274500C36c009bDB2bfB26474422f",
+    "optionsEngine": "0xdf87f8dB5F0d153cb47DEbe4e5e1b20D99B537d9",
+    "orderBook": "0x51718Fb224deD4cd2E9e3cD41D8c079C34fa551C",
+    "settlementEngine": "0x295B43BFfd9BcE12cB6318d13DB1D183ebD2655D",
+    "riskManager": "0x75680Ed1A00c6d79c511F3BDaB75c8f3a0cCa0dE",
+    "governance": "0xBd3f2e4cAB602D7b0F243B468fE10F51D2a76943",
+    "controller": "0x89D8A46098FC85f05a69b3B673F6341B45C5A1AF"
+  },
+  "configurationStatus": {
+    "optionsEngineRole": true,
+    "volatilityOracleSet": true,
+    "settlementEngineSet": true,
+    "orderBookSet": true,
+    "governanceConfigured": true,
+    "btcAddedToOracle": true,
+    "ethAddedToOracle": true,
+    "aaplAddedToOracle": true,
+    "oracleNodeAdded": true,
+    "tokenRegistryAssetsListed": true
+  }
+}

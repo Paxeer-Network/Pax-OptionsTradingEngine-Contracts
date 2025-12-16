@@ -1,0 +1,58 @@
+{
+    "name": "@paxeer/options-contracts",
+    "version": "1.0.0",
+    "description": "On-chain options trading system for tokenized stocks and cryptocurrencies",
+    "main": "",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/paxeer/options.git"
+    },
+    "keywords": ["ethereum", "solidity", "options", "defi", "trading", "derivatives", "paxeer"],
+    "scripts": {
+      "compile": "hardhat compile",
+      "build": "hardhat compile && forge build",
+      "test": "hardhat test",
+      "test:forge": "forge test -vvv",
+      "test:gas": "REPORT_GAS=true hardhat test",
+      "coverage": "hardhat coverage",
+      "coverage:forge": "forge coverage",
+      "lint": "pnpm run lint:sol && pnpm run lint:js",
+      "lint:sol": "solhint 'contracts/**/*.sol'",
+      "lint:js": "eslint 'scripts/**/*.js' 'test/**/*.js'",
+      "format": "prettier --write 'contracts/**/*.sol' 'scripts/**/*.js' 'test/**/*.js'",
+      "format:check": "prettier --check 'contracts/**/*.sol' 'scripts/**/*.js' 'test/**/*.js'",
+      "deploy": "hardhat run scripts/deploy.js --network paxeer-network",
+      "deploy:production": "hardhat run scripts/deploy-production.js --network paxeer-network",
+      "verify": "hardhat run scripts/verify-contracts.js --network paxeer-network",
+      "e2e": "hardhat run scripts/e2e-test.js --network paxeer-network",
+      "node": "hardhat node",
+      "console": "hardhat console",
+      "clean": "hardhat clean && forge clean && rm -rf coverage typechain-types",
+      "size": "hardhat size-contracts",
+      "snapshot": "forge snapshot",
+      "slither": "slither . --config-file slither.config.json",
+      "prepare": "husky install"
+    },
+    "devDependencies": {
+      "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+      "dotenv": "^16.4.5",
+      "hardhat": "^2.22.6"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+      "@openzeppelin/contracts": "^5.4.0",
+      "@openzeppelin/contracts-upgradeable": "^5.4.0",
+      "@openzeppelin/hardhat-upgrades": "^3.9.1",
+      "axios": "^1.11.0",
+      "cassandra-driver": "^4.8.0",
+      "cors": "^2.8.5",
+      "ethers": "^6.15.0",
+      "express": "^5.1.0",
+      "keccak256": "^1.0.6",
+      "multer": "^1.4.5-lts.1",
+      "mysql2": "^3.14.3",
+      "pg": "^8.16.3"
+    }
+  }
+  

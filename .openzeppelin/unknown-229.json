@@ -1,0 +1,5302 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0xB86FadF46704B18D29F8BeAA172edD220Dc4ffAE",
+      "txHash": "0x9b77749f3de33a6c142971044299443a5194a536e69030bbc68b172c5de0f84e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xCADEc9EaAf70c751e8A046C1797c9eDa4600CE28",
+      "txHash": "0xff452e91db17230f7dd328bc19a9d4b30d741fb408167aacfef523cf1053b1a0",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4d9Ba1e42937475610fDdda8Bc8B43FCd0A16C01",
+      "txHash": "0xe87718fc8898349bd2f44926dbb9260d02c109cd27486a4e218e69afd72df89f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1045674c6D41Ebc2C254881c8416930f76D45972",
+      "txHash": "0xa74e1c8af7fa013f9e2cd768c2ef6095ea23cc4f9332f4df0148ed2bedddbcce",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc22889ABc24b195712703d1ae17cbc2Ab1F25F0c",
+      "txHash": "0x27d736032e73ff259e798564a3af5f88c17ac85502fee8e15ad11b4a46ca1eec",
+      "kind": "uups"
+    },
+    {
+      "address": "0x58A5C474Bc6620028c78032d8a1B0Ee8609A21BF",
+      "txHash": "0x6bce3e5f71ac5569796ef2be05235b903364ccd0468e53b23a81948e1b523743",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7f567412c6AF6a7eB9C1c92e1e27BBC15F38D0bC",
+      "txHash": "0x0a0d2959909a86cd5bac99bbd86f7ff978e0943327d3d511107e442b0d7c9a61",
+      "kind": "uups"
+    },
+    {
+      "address": "0xcfB498B66149605f52D1D9d4f94F5c55D660270F",
+      "txHash": "0xdcb47fb628519ffcbfd182f8b96eb8a0fdb5c6f4d8b386abbc1ec17026211963",
+      "kind": "uups"
+    },
+    {
+      "address": "0x375783C58d1B6ab36652718142db145Ddaa56843",
+      "txHash": "0xf04ccb2548616689af933badf6c2950bd972d24cde96ad9217e2cdaa37bb0ae7",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE21170A0C5697a5840DdA39a90096fb69a091621",
+      "txHash": "0x70fa22c8ed943daa04872e66821a701aabfeba485c1127470f32eb49857cd745",
+      "kind": "uups"
+    },
+    {
+      "address": "0x23F76feA2923C7cb946f437D9AC87783E873Bbe3",
+      "txHash": "0x6d85f82cb228db906a2b9fdd2b1c6fbcb9b2ba3b3802e4b9d837f25ed1e3e406",
+      "kind": "uups"
+    },
+    {
+      "address": "0x553e4eD54C40076ac602732Ed66aDAa83Bf1D797",
+      "txHash": "0x3424514551e5c04d5053d03bf9c4b2e40a14a4a2f474c4c1b92d38f161352ab8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4937f812D3B9F409B7c2B6ca73f3A10C3b3D198F",
+      "txHash": "0x520faf671acf2631fd08a42394fb39e0afcefbb419dcdc8f5a0f4969f9446646",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8A7A79beac68a34B39627620447dda3D5a428cb2",
+      "txHash": "0x7dc84d57671d414e4a3186c8458076fd1e69c645f95ef301ec04863a0e668c34",
+      "kind": "uups"
+    },
+    {
+      "address": "0xB157f4eaE9bF036d3246A404B504574EE9b78bea",
+      "txHash": "0x349c2cbfe30223a9fc87b45c4c618957b19deb9fb6f687a605703a68331b9076",
+      "kind": "uups"
+    },
+    {
+      "address": "0xcd35BFB166fAb1Ce1E6Da9d68a03D181a2002dBc",
+      "txHash": "0x04fd5c2e813824f7082d279c54f9875bd6f62b830f39fe9b71bd2be9bc4e7120",
+      "kind": "uups"
+    },
+    {
+      "address": "0x21A6cAdf8fa6b5949060b8F10d142f5f43816Ea9",
+      "txHash": "0x61566da9b34294501a3e5a23e600fa5d8b7874eed5f2714fa4ef1058ce39e181",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd09FD6e04Ae617cEC9F5FD66C40bEf9cF4327581",
+      "txHash": "0x16bff1faad930cba56fc454768c539d884a11717ed6d33e96e75fddf360fc4e4",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA1C540FfCFbbBc69a0F57b77C7607717aEAD7E65",
+      "txHash": "0x49a5940f69d3d8f7ebfeb03f0cea9ad4c34e0dcca0654f8d49c4544a1a389627",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE1525A5917A882029375a719D67e9B2e188F01f9",
+      "txHash": "0x53168fae49d56360cf8da615c65ba010c7c34a6952219f983227611ef4e8f1fa",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa436545767f8058669f8bE6257B7De56D444c154",
+      "txHash": "0xe513813d316e2b8ed16a7de6d00ea4c84a194788d6be5c748002b944a8053656",
+      "kind": "uups"
+    },
+    {
+      "address": "0x42b231658552aB91629febEA686D44a7f7D40a71",
+      "txHash": "0x62956a79b3a1c96439e8632b640c4d71c811f4500e013ed1f5f69402ae958e39",
+      "kind": "uups"
+    },
+    {
+      "address": "0x66c59bCd980E01C739f7fD30E20F2A7A90ddc8B5",
+      "txHash": "0x077ec627333d0cdf69c4dbf1e14eaabef9a45928e25e45bd93bbef413153fe6b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4b3c26F82AC7d1e0b75ed676c9b70a4Bc0d853B6",
+      "txHash": "0x6c6449478cd11749a4f7ae91ea74ac0e70e8c1b8c98bc96c6afa7ba8c92d6604",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7B43682d562173b62D878E0d8d46EE21C8b3A2DC",
+      "txHash": "0x5fd58fe43bebbc705fb923514ce55724ba5c325edc0fd984286d4e60d52b06c8",
+      "kind": "uups"
+    },
+    {
+      "address": "0xB63e1b21958Bb09FA3fa74776550d8CfA8df8b55",
+      "txHash": "0xee534430112bbc69056fa37bc916a7ae6986e9fbfc6eb9f8343f94dafb52b523",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA50dC0B1706D2299E6D62cB1aB5395D168ce8174",
+      "txHash": "0x473e489ab826c61c5d2244af496ea669538c3d5d7bfd6c4c9ecbf0daa312f24e",
+      "kind": "uups"
+    },
+    {
+      "address": "0x115553417BD2FCc436961b9cd7F6b2062C35561d",
+      "txHash": "0xc67cebc30e62abe3b8c10755de07c8f459c766c444d85b630b0ce480ad23f31f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x47683b1B48C8ba3806578c20468cde294Cd816B1",
+      "txHash": "0xfcecf510b53fb10f9437b8c98a2ba1c90e36b847134f6ef2e86de18e3c0d8754",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA424eFB548C1120fa05fBDD8c8085D622b97B2F0",
+      "txHash": "0x9d934df8abbc98492a966fee1aebb5ba7bc7b36ce612d5739b31a88a0eb8a9c8",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBD6fE9092F1f54d2b451F9430Cb80F55E2dbd62A",
+      "txHash": "0x61e7097510c5de0783da8362358b278ea79db4290985404b13b8912a37ffaba5",
+      "kind": "uups"
+    },
+    {
+      "address": "0x740e4530CF39803365e180724Fda771325569d4c",
+      "txHash": "0x3ea28c242d01946e45d1cb9b783203ef37dbb0851a1b77558348f50341cbfb96",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0ADFb01caF9c561E8ED6E65997214c055037739E",
+      "txHash": "0x13f9ad23a263417a2c68edf85e6505eedcab09ef4843213919301d86a8f57dcc",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2561880e5722801d5F0213B960f9Ea06B1A765fA",
+      "txHash": "0x76b1498db3b4aac2b11bb1c841bb089afdb180d605f1db2c556e716755551b96",
+      "kind": "uups"
+    },
+    {
+      "address": "0xFF87f2ECb62274500C36c009bDB2bfB26474422f",
+      "txHash": "0xf83941345a2e4fdf858ce84089c8f88b7e99703db8623453b3fd7cf7a240b620",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdf87f8dB5F0d153cb47DEbe4e5e1b20D99B537d9",
+      "txHash": "0x8459be2089b1e6cce8a54b4a2b3a9178105296e0f881590f649b872ad5d976c1",
+      "kind": "uups"
+    },
+    {
+      "address": "0x51718Fb224deD4cd2E9e3cD41D8c079C34fa551C",
+      "txHash": "0x2ae63da0d56a7380fe98197aec0b9c761dda3f75bc2f1ebf7849a88cb8287f6d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x295B43BFfd9BcE12cB6318d13DB1D183ebD2655D",
+      "txHash": "0x3005897f5dde725bd5630d84e1e64600e0e4d6a7bbd289978909523757323246",
+      "kind": "uups"
+    },
+    {
+      "address": "0x75680Ed1A00c6d79c511F3BDaB75c8f3a0cCa0dE",
+      "txHash": "0x701d55a9a84a1a1115e9e063d932272430d2946e227b1a558b9a5ffa95bc1b9d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBd3f2e4cAB602D7b0F243B468fE10F51D2a76943",
+      "txHash": "0x4cf5c87bf12b0b49d238053fa2b7de0fb747e3f964fb312eaaf48c3b2a735d9f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x89D8A46098FC85f05a69b3B673F6341B45C5A1AF",
+      "txHash": "0x9489aaf12c1e922701fef54d973c277df7bfc99ffc9e395e78bf568f3144e989",
+      "kind": "uups"
+    }
+  ],
+  "impls": {
+    "320fd26541250aa0be649b73dc56fedfc89c761b6d1b1fb011b264ba0bc6aa01": {
+      "address": "0x5d36F07Ff3b6E0ba282942b4Cd84791365081B09",
+      "txHash": "0xcd350d0300cd03a0e723be59d53eb017e4183ccdc8d6e83600e3e7b0483549a5",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "_latestPrices",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_bytes32,t_struct(PriceData)8060_storage)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:30"
+          },
+          {
+            "label": "_assetConfigs",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_bytes32,t_struct(AssetConfig)8073_storage)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:31"
+          },
+          {
+            "label": "_historicalPrices",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_uint256))",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:32"
+          },
+          {
+            "label": "_priceTimestamps",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:33"
+          },
+          {
+            "label": "_impliedVolatility",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:34"
+          },
+          {
+            "label": "_latestRound",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_bytes32,t_uint80)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:37"
+          },
+          {
+            "label": "_rounds",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint80,t_struct(RoundData)15934_storage))",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:38"
+          },
+          {
+            "label": "_supportedAssets",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_array(t_bytes32)dyn_storage",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:48"
+          },
+          {
+            "label": "_assetIndex",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:49"
+          },
+          {
+            "label": "_oracleNodes",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:52"
+          },
+          {
+            "label": "_isOracleNode",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:53"
+          },
+          {
+            "label": "defaultHeartbeat",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_uint256",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:56"
+          },
+          {
+            "label": "defaultDeviationThreshold",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_uint256",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:57"
+          },
+          {
+            "label": "maxHistoricalPrices",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_uint256",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:58"
+          },
+          {
+            "label": "twapWindow",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_uint256",
+            "contract": "PriceOracle",
+            "src": "contracts/oracle/PriceOracle.sol:59"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_bytes32)dyn_storage": {
+            "label": "bytes32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_int256": {
+            "label": "int256",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(bytes32 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(bytes32 => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint80,t_struct(RoundData)15934_storage))": {
+            "label": "mapping(bytes32 => mapping(uint80 => struct PriceOracle.RoundData))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(AssetConfig)8073_storage)": {
+            "label": "mapping(bytes32 => struct IOracle.AssetConfig)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(PriceData)8060_storage)": {
+            "label": "mapping(bytes32 => struct IOracle.PriceData)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_uint256)": {
+            "label": "mapping(bytes32 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_uint80)": {
+            "label": "mapping(bytes32 => uint80)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint80,t_struct(RoundData)15934_storage)": {
+            "label": "mapping(uint80 => struct PriceOracle.RoundData)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AssetConfig)8073_storage": {
+            "label": "struct IOracle.AssetConfig",
+            "members": [
+              {
+                "label": "assetId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "assetType",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "heartbeat",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "deviationThreshold",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "isActive",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(PriceData)8060_storage": {
+            "label": "struct IOracle.PriceData",
+            "members": [
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "timestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "confidence",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "isValid",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(RoundData)15934_storage": {
+            "label": "struct PriceOracle.RoundData",
+            "members": [
+              {
+                "label": "answer",
+                "type": "t_int256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "updatedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "answeredInRound",
+                "type": "t_uint80",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          },
+          "t_uint80": {
+            "label": "uint80",
+            "numberOfBytes": "10"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "49319fccc8560989f3bbdcdd0cb704a8c2e1c7e6de2488b87459f71c9f797b9d": {
+      "address": "0xe1e527513783f9D8F6e396444BB200CC8A2849e4",
+      "txHash": "0x2403c73238fc979966ef02b587600d9f97f346fc629ed1515e8b140c9611becb",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "_ivSurface",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_mapping(t_uint256,t_uint256)))",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:26"
+          },
+          {
+            "label": "_atmVolatility",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_uint256))",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:29"
+          },
+          {
+            "label": "_smileParams",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_struct(SmileParams)17551_storage))",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:39"
+          },
+          {
+            "label": "_termStructure",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_bytes32,t_struct(TermStructure)17569_storage)",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:50"
+          },
+          {
+            "label": "_realizedVol",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_uint256))",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:53"
+          },
+          {
+            "label": "_supportedExpiries",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:56"
+          },
+          {
+            "label": "_standardStrikes",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_array(t_uint256)dyn_storage",
+            "contract": "VolatilityOracle",
+            "src": "contracts/oracle/VolatilityOracle.sol:59"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_int256": {
+            "label": "int256",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(bytes32 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint256,t_mapping(t_uint256,t_uint256)))": {
+            "label": "mapping(bytes32 => mapping(uint256 => mapping(uint256 => uint256)))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint256,t_struct(SmileParams)17551_storage))": {
+            "label": "mapping(bytes32 => mapping(uint256 => struct VolatilityOracle.SmileParams))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(bytes32 => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(TermStructure)17569_storage)": {
+            "label": "mapping(bytes32 => struct VolatilityOracle.TermStructure)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(uint256 => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(SmileParams)17551_storage)": {
+            "label": "mapping(uint256 => struct VolatilityOracle.SmileParams)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(SmileParams)17551_storage": {
+            "label": "struct VolatilityOracle.SmileParams",
+            "members": [
+              {
+                "label": "atmVol",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "skew",
+                "type": "t_int256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "kurtosis",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "timestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(TermStructure)17569_storage": {
+            "label": "struct VolatilityOracle.TermStructure",
+            "members": [
+              {
+                "label": "shortTermVol",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "midTermVol",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "longTermVol",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "meanReversion",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "longTermMean",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "bf335ae8d825f523c4aa7438ccef0c04fe9ba2edeff0c7e92865e65fb6f6efdb": {
+      "address": "0xD659f19b5FD5AC7151C8790636c1Da8c56824328",
+      "txHash": "0x0ff8dde254f4990154ef3c6be8f46d92eb3e10f18907d895ab134b09c2a4289b",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "_assets",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_bytes32,t_struct(TokenInfo)9261_storage)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:27"
+          },
+          {
+            "label": "_symbolToAssetId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:28"
+          },
+          {
+            "label": "_addressToAssetId",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_mapping(t_address,t_bytes32)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:29"
+          },
+          {
+            "label": "_tradingHours",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_bytes32,t_struct(TradingHours)9278_storage)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:30"
+          },
+          {
+            "label": "_metadata",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_bytes32,t_struct(AssetMetadata)9295_storage)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:31"
+          },
+          {
+            "label": "_allAssets",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_array(t_bytes32)dyn_storage",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:34"
+          },
+          {
+            "label": "_assetsByClass",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_enum(AssetClass)9221,t_array(t_bytes32)dyn_storage)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:35"
+          },
+          {
+            "label": "_assetIndex",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:36"
+          },
+          {
+            "label": "_haltReasons",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_bytes32,t_string_storage)",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:39"
+          },
+          {
+            "label": "defaultMinTradeSize",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:42"
+          },
+          {
+            "label": "defaultMaxPositionSize",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_uint256",
+            "contract": "TokenRegistry",
+            "src": "contracts/registry/TokenRegistry.sol:43"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_bool)7_storage": {
+            "label": "bool[7]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_bytes32)dyn_storage": {
+            "label": "bytes32[]",
+            "numberOfBytes": "32"
+          },
+          "t_enum(AssetClass)9221": {
+            "label": "enum ITokenRegistry.AssetClass",
+            "members": [
+              "CRYPTO",
+              "STOCK",
+              "INDEX",
+              "COMMODITY",
+              "FOREX",
+              "ETF"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(TradingStatus)9226": {
+            "label": "enum ITokenRegistry.TradingStatus",
+            "members": [
+              "ACTIVE",
+              "HALTED",
+              "DELISTED",
+              "PENDING"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_int16": {
+            "label": "int16",
+            "numberOfBytes": "2"
+          },
+          "t_mapping(t_address,t_bytes32)": {
+            "label": "mapping(address => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_string_storage)": {
+            "label": "mapping(bytes32 => string)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(AssetMetadata)9295_storage)": {
+            "label": "mapping(bytes32 => struct ITokenRegistry.AssetMetadata)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(TokenInfo)9261_storage)": {
+            "label": "mapping(bytes32 => struct ITokenRegistry.TokenInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(TradingHours)9278_storage)": {
+            "label": "mapping(bytes32 => struct ITokenRegistry.TradingHours)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_uint256)": {
+            "label": "mapping(bytes32 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(AssetClass)9221,t_array(t_bytes32)dyn_storage)": {
+            "label": "mapping(enum ITokenRegistry.AssetClass => bytes32[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AssetMetadata)9295_storage": {
+            "label": "struct ITokenRegistry.AssetMetadata",
+            "members": [
+              {
+                "label": "sector",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "industry",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "country",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "exchange",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "isin",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "marketCap",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "circulatingSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "totalSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              }
+            ],
+            "numberOfBytes": "256"
+          },
+          "t_struct(TokenInfo)9261_storage": {
+            "label": "struct ITokenRegistry.TokenInfo",
+            "members": [
+              {
+                "label": "assetId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "tokenAddress",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "assetClass",
+                "type": "t_enum(AssetClass)9221",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "decimals",
+                "type": "t_uint8",
+                "offset": 1,
+                "slot": "4"
+              },
+              {
+                "label": "status",
+                "type": "t_enum(TradingStatus)9226",
+                "offset": 2,
+                "slot": "4"
+              },
+              {
+                "label": "minTradeSize",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "maxPositionSize",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "tickSize",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "contractMultiplier",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "oracleId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "isMarginable",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "10"
+              },
+              {
+                "label": "marginRequirement",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "11"
+              },
+              {
+                "label": "listingDate",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "12"
+              },
+              {
+                "label": "market",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "13"
+              }
+            ],
+            "numberOfBytes": "448"
+          },
+          "t_struct(TradingHours)9278_storage": {
+            "label": "struct ITokenRegistry.TradingHours",
+            "members": [
+              {
+                "label": "openHour",
+                "type": "t_uint8",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "openMinute",
+                "type": "t_uint8",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "closeHour",
+                "type": "t_uint8",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "closeMinute",
+                "type": "t_uint8",
+                "offset": 3,
+                "slot": "0"
+              },
+              {
+                "label": "timezone",
+                "type": "t_int16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "tradingDays",
+                "type": "t_array(t_bool)7_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "is24h",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "1f680d91445529fefa4d81f188d7681fd5c2ae4d0b976da749fa44595c0d9b6f": {
+      "address": "0x78FFdaa37Cb0C611222765B261705f3B6b6Cd1cf",
+      "txHash": "0x534f8650346d0e4523b917523f7709ae2a28eb04f8aa03cb6af5e36d75767cf9",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "priceOracle",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOracle)8219",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:37"
+          },
+          {
+            "label": "_collateralConfigs",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_address,t_struct(CollateralConfig)7200_storage)",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:40"
+          },
+          {
+            "label": "_acceptedTokens",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:41"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:44"
+          },
+          {
+            "label": "_lockedCollateral",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_address,t_mapping(t_uint256,t_uint256))",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:45"
+          },
+          {
+            "label": "_totalLocked",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:46"
+          },
+          {
+            "label": "_marginRequirements",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_bytes32,t_struct(MarginRequirement)7222_storage)",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:49"
+          },
+          {
+            "label": "_positionMargins",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_uint256,t_struct(PositionMargin)7233_storage)",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:52"
+          },
+          {
+            "label": "defaultInitialMargin",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:55"
+          },
+          {
+            "label": "defaultMaintenanceMargin",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:56"
+          },
+          {
+            "label": "defaultLiquidationMargin",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_uint256",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:57"
+          },
+          {
+            "label": "liquidationPenalty",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_uint256",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:60"
+          },
+          {
+            "label": "liquidatorReward",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_uint256",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:61"
+          },
+          {
+            "label": "settlementToken",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_address",
+            "contract": "CollateralManager",
+            "src": "contracts/collateral/CollateralManager.sol:64"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IOracle)8219": {
+            "label": "contract IOracle",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_uint256,t_uint256))": {
+            "label": "mapping(address => mapping(uint256 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_struct(CollateralConfig)7200_storage)": {
+            "label": "mapping(address => struct ICollateralManager.CollateralConfig)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(MarginRequirement)7222_storage)": {
+            "label": "mapping(bytes32 => struct ICollateralManager.MarginRequirement)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PositionMargin)7233_storage)": {
+            "label": "mapping(uint256 => struct ICollateralManager.PositionMargin)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(CollateralConfig)7200_storage": {
+            "label": "struct ICollateralManager.CollateralConfig",
+            "members": [
+              {
+                "label": "token",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "haircut",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxUtilization",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "isAccepted",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "decimals",
+                "type": "t_uint8",
+                "offset": 1,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(MarginRequirement)7222_storage": {
+            "label": "struct ICollateralManager.MarginRequirement",
+            "members": [
+              {
+                "label": "initialMargin",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maintenanceMargin",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "liquidationMargin",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              }
+            ],
+            "numberOfBytes": "96"
+          },
+          "t_struct(PositionMargin)7233_storage": {
+            "label": "struct ICollateralManager.PositionMargin",
+            "members": [
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "requiredMargin",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "lockedCollateral",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "marginLevel",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "isLiquidatable",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "8c07f1d170d139bf6c2f75f8a895ac85b95b7003d58f8b51b251d0bb02e681c1": {
+      "address": "0x662f578b3C837F3DDa84908120EDc7ff2da5e156",
+      "txHash": "0x4ec21a06138910fb5ff12d1a17c80266aaea14401fe786f12eee0397240ea7e8",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "priceOracle",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOracle)8219",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:35"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(ICollateralManager)7479",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:36"
+          },
+          {
+            "label": "volatilityOracle",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:37"
+          },
+          {
+            "label": "settlementEngine",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:38"
+          },
+          {
+            "label": "orderBook",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:39"
+          },
+          {
+            "label": "_options",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_uint256,t_struct(Option)7792_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:42"
+          },
+          {
+            "label": "_positions",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_uint256,t_struct(OptionPosition)7809_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:43"
+          },
+          {
+            "label": "_series",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_bytes32,t_struct(OptionSeries)7821_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:44"
+          },
+          {
+            "label": "_optionIdCounter",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:47"
+          },
+          {
+            "label": "_positionIdCounter",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:48"
+          },
+          {
+            "label": "_optionsByAsset",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:51"
+          },
+          {
+            "label": "_positionsByHolder",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:52"
+          },
+          {
+            "label": "_positionsByOption",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:53"
+          },
+          {
+            "label": "_optionsByExpiry",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_bytes32,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:54"
+          },
+          {
+            "label": "_openInterest",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:57"
+          },
+          {
+            "label": "_totalLongPositions",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:58"
+          },
+          {
+            "label": "_totalShortPositions",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:59"
+          },
+          {
+            "label": "minExpiration",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:62"
+          },
+          {
+            "label": "maxExpiration",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:63"
+          },
+          {
+            "label": "defaultContractSize",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:64"
+          },
+          {
+            "label": "riskFreeRate",
+            "offset": 0,
+            "slot": "20",
+            "type": "t_uint256",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:65"
+          },
+          {
+            "label": "defaultSettlementToken",
+            "offset": 0,
+            "slot": "21",
+            "type": "t_address",
+            "contract": "OptionsEngine",
+            "src": "contracts/options/OptionsEngine.sol:68"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ICollateralManager)7479": {
+            "label": "contract ICollateralManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOracle)8219": {
+            "label": "contract IOracle",
+            "numberOfBytes": "20"
+          },
+          "t_enum(OptionState)7758": {
+            "label": "enum IOptionsEngine.OptionState",
+            "members": [
+              "ACTIVE",
+              "EXERCISED",
+              "EXPIRED",
+              "CANCELLED"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OptionStyle)7753": {
+            "label": "enum IOptionsEngine.OptionStyle",
+            "members": [
+              "EUROPEAN",
+              "AMERICAN"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OptionType)7750": {
+            "label": "enum IOptionsEngine.OptionType",
+            "members": [
+              "CALL",
+              "PUT"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(SettlementType)7761": {
+            "label": "enum IOptionsEngine.SettlementType",
+            "members": [
+              "CASH",
+              "PHYSICAL"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_int256": {
+            "label": "int256",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(address => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(bytes32 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))": {
+            "label": "mapping(bytes32 => mapping(uint256 => uint256[]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(OptionSeries)7821_storage)": {
+            "label": "mapping(bytes32 => struct IOptionsEngine.OptionSeries)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(uint256 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Option)7792_storage)": {
+            "label": "mapping(uint256 => struct IOptionsEngine.Option)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(OptionPosition)7809_storage)": {
+            "label": "mapping(uint256 => struct IOptionsEngine.OptionPosition)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Option)7792_storage": {
+            "label": "struct IOptionsEngine.Option",
+            "members": [
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "underlyingAsset",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "optionType",
+                "type": "t_enum(OptionType)7750",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "style",
+                "type": "t_enum(OptionStyle)7753",
+                "offset": 1,
+                "slot": "2"
+              },
+              {
+                "label": "strikePrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "expiration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "contractSize",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "premium",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "settlement",
+                "type": "t_enum(SettlementType)7761",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "settlementToken",
+                "type": "t_address",
+                "offset": 1,
+                "slot": "7"
+              },
+              {
+                "label": "state",
+                "type": "t_enum(OptionState)7758",
+                "offset": 21,
+                "slot": "7"
+              },
+              {
+                "label": "createdAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "seriesId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "9"
+              }
+            ],
+            "numberOfBytes": "320"
+          },
+          "t_struct(OptionPosition)7809_storage": {
+            "label": "struct IOptionsEngine.OptionPosition",
+            "members": [
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "holder",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "quantity",
+                "type": "t_int256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "collateralAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "averagePrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "openedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "lastUpdatedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              }
+            ],
+            "numberOfBytes": "256"
+          },
+          "t_struct(OptionSeries)7821_storage": {
+            "label": "struct IOptionsEngine.OptionSeries",
+            "members": [
+              {
+                "label": "seriesId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "underlyingAsset",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "expiration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "strikes",
+                "type": "t_array(t_uint256)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "isActive",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "c04469dce194400c1311a9a919a60e412bca178350e4892478ff1b64139e6887": {
+      "address": "0x402438606efd873bf4cf03D6aE45dB03D1B6FDBd",
+      "txHash": "0xe6491fb8c33cee7e823385eca8b93338058783e1cbe6fa482f6083b976f3ce84",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "optionsEngine",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOptionsEngine)2626",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:31"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(ICollateralManager)2322",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:32"
+          },
+          {
+            "label": "_orders",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_mapping(t_uint256,t_struct(Order)2681_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:34"
+          },
+          {
+            "label": "_orderIdCounter",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:35"
+          },
+          {
+            "label": "_tradeIdCounter",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:36"
+          },
+          {
+            "label": "_bids",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:38"
+          },
+          {
+            "label": "_asks",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:39"
+          },
+          {
+            "label": "_bidPrices",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:40"
+          },
+          {
+            "label": "_askPrices",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:41"
+          },
+          {
+            "label": "_traderOrders",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:43"
+          },
+          {
+            "label": "_optionOrders",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:44"
+          },
+          {
+            "label": "_trades",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_uint256,t_struct(Trade)2702_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:46"
+          },
+          {
+            "label": "_optionTrades",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:47"
+          },
+          {
+            "label": "_traderTrades",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:48"
+          },
+          {
+            "label": "_lastTradePrice",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:50"
+          },
+          {
+            "label": "_24hVolume",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:51"
+          },
+          {
+            "label": "_24hVolumeTimestamp",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:52"
+          },
+          {
+            "label": "_totalOpenInterest",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:53"
+          },
+          {
+            "label": "minOrderSize",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:55"
+          },
+          {
+            "label": "maxOrderSize",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:56"
+          },
+          {
+            "label": "makerFee",
+            "offset": 0,
+            "slot": "20",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:57"
+          },
+          {
+            "label": "takerFee",
+            "offset": 0,
+            "slot": "21",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:58"
+          },
+          {
+            "label": "feeRecipient",
+            "offset": 0,
+            "slot": "22",
+            "type": "t_address",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:59"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ICollateralManager)2322": {
+            "label": "contract ICollateralManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOptionsEngine)2626": {
+            "label": "contract IOptionsEngine",
+            "numberOfBytes": "20"
+          },
+          "t_enum(OrderSide)2637": {
+            "label": "enum IOrderBook.OrderSide",
+            "members": [
+              "BUY",
+              "SELL"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OrderStatus)2643": {
+            "label": "enum IOrderBook.OrderStatus",
+            "members": [
+              "OPEN",
+              "PARTIALLY_FILLED",
+              "FILLED",
+              "CANCELLED",
+              "EXPIRED"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OrderType)2634": {
+            "label": "enum IOrderBook.OrderType",
+            "members": [
+              "MARKET",
+              "LIMIT",
+              "STOP",
+              "STOP_LIMIT"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(TimeInForce)2648": {
+            "label": "enum IOrderBook.TimeInForce",
+            "members": [
+              "GTC",
+              "IOC",
+              "FOK",
+              "GTD"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(address => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(uint256 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))": {
+            "label": "mapping(uint256 => mapping(uint256 => uint256[]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Order)2681_storage)": {
+            "label": "mapping(uint256 => struct IOrderBook.Order)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Trade)2702_storage)": {
+            "label": "mapping(uint256 => struct IOrderBook.Trade)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Order)2681_storage": {
+            "label": "struct IOrderBook.Order",
+            "members": [
+              {
+                "label": "orderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "trader",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "orderType",
+                "type": "t_enum(OrderType)2634",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "side",
+                "type": "t_enum(OrderSide)2637",
+                "offset": 21,
+                "slot": "2"
+              },
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "filledQuantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "stopPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "timeInForce",
+                "type": "t_enum(TimeInForce)2648",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "expiration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "status",
+                "type": "t_enum(OrderStatus)2643",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "createdAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "10"
+              },
+              {
+                "label": "updatedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "11"
+              }
+            ],
+            "numberOfBytes": "384"
+          },
+          "t_struct(Trade)2702_storage": {
+            "label": "struct IOrderBook.Trade",
+            "members": [
+              {
+                "label": "tradeId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "buyOrderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sellOrderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "buyer",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "seller",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "timestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "tradeHash",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "9"
+              }
+            ],
+            "numberOfBytes": "320"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "cfbc2db5d777dd695002c75aea1e5fcc4b07c59be85cd78992d767abced03a32": {
+      "address": "0xCd756C80528eFC4C64eBe128fdE9F8BBa3A8892b",
+      "txHash": "0xd5a42bcf0c76331ee222dede72d8a8dd72022892a6dfcdf642d95c073bcd1a01",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "optionsEngine",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOptionsEngine)5673",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:36"
+          },
+          {
+            "label": "priceOracle",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IOracle)5844",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:37"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_contract(ICollateralManager)5104",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:38"
+          },
+          {
+            "label": "_settlements",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_uint256,t_struct(SettlementRecord)6569_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:40"
+          },
+          {
+            "label": "_exerciseRequests",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_uint256,t_struct(ExerciseRequest)6582_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:41"
+          },
+          {
+            "label": "_assignments",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_uint256,t_struct(AssignmentRecord)6595_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:42"
+          },
+          {
+            "label": "_expirationBatches",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_bytes32,t_struct(ExpirationBatch)6609_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:43"
+          },
+          {
+            "label": "_settlementIdCounter",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:45"
+          },
+          {
+            "label": "_requestIdCounter",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:46"
+          },
+          {
+            "label": "_assignmentIdCounter",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:47"
+          },
+          {
+            "label": "_settlementPrices",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:50"
+          },
+          {
+            "label": "_priceFinalized",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_uint256,t_bool)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:51"
+          },
+          {
+            "label": "_assignmentQueue",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_uint256,t_array(t_address)dyn_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:54"
+          },
+          {
+            "label": "_writerPositions",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:55"
+          },
+          {
+            "label": "_pendingExercises",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:58"
+          },
+          {
+            "label": "_accountSettlements",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:61"
+          },
+          {
+            "label": "exerciseWindow",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:64"
+          },
+          {
+            "label": "settlementDelay",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:65"
+          },
+          {
+            "label": "autoExerciseEnabled",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_bool",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:66"
+          },
+          {
+            "label": "autoExerciseThreshold",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_uint256",
+            "contract": "SettlementEngine",
+            "src": "contracts/settlement/SettlementEngine.sol:67"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ICollateralManager)5104": {
+            "label": "contract ICollateralManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOptionsEngine)5673": {
+            "label": "contract IOptionsEngine",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOracle)5844": {
+            "label": "contract IOracle",
+            "numberOfBytes": "20"
+          },
+          "t_enum(SettlementStatus)6543": {
+            "label": "enum ISettlement.SettlementStatus",
+            "members": [
+              "PENDING",
+              "PROCESSING",
+              "COMPLETED",
+              "FAILED",
+              "DISPUTED"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(address => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(ExpirationBatch)6609_storage)": {
+            "label": "mapping(bytes32 => struct ISettlement.ExpirationBatch)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_array(t_address)dyn_storage)": {
+            "label": "mapping(uint256 => address[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_bool)": {
+            "label": "mapping(uint256 => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(AssignmentRecord)6595_storage)": {
+            "label": "mapping(uint256 => struct ISettlement.AssignmentRecord)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(ExerciseRequest)6582_storage)": {
+            "label": "mapping(uint256 => struct ISettlement.ExerciseRequest)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(SettlementRecord)6569_storage)": {
+            "label": "mapping(uint256 => struct ISettlement.SettlementRecord)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AssignmentRecord)6595_storage": {
+            "label": "struct ISettlement.AssignmentRecord",
+            "members": [
+              {
+                "label": "assignmentId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "writer",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "settlementAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "assignedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(ExerciseRequest)6582_storage": {
+            "label": "struct ISettlement.ExerciseRequest",
+            "members": [
+              {
+                "label": "requestId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "holder",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "requestedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "isProcessed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(ExpirationBatch)6609_storage": {
+            "label": "struct ISettlement.ExpirationBatch",
+            "members": [
+              {
+                "label": "batchId",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionIds",
+                "type": "t_array(t_uint256)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "expirationTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "settlementPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "isProcessed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "processedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(SettlementRecord)6569_storage": {
+            "label": "struct ISettlement.SettlementRecord",
+            "members": [
+              {
+                "label": "settlementId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "positionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "holder",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "writer",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "settlementPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "payoutAmount",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "payoutToken",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "status",
+                "type": "t_enum(SettlementStatus)6543",
+                "offset": 20,
+                "slot": "8"
+              },
+              {
+                "label": "settledAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "settlementHash",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "10"
+              }
+            ],
+            "numberOfBytes": "352"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "fb5c361a5a3beb7c7cd71ed1ae5d62a8f555e09b12622caf57ec44a52f251a1a": {
+      "address": "0xe60Ba57BF2392482eD9e21C0dc083342236e7188",
+      "txHash": "0xfda3d862024ad31c748f9cade6915696af3a9fc3b50929dc3d69c9de3c8e899d",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "optionsEngine",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOptionsEngine)5673",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:30"
+          },
+          {
+            "label": "priceOracle",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IOracle)5844",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:31"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_contract(ICollateralManager)5104",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:32"
+          },
+          {
+            "label": "_riskParams",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_mapping(t_bytes32,t_struct(RiskParameters)6226_storage)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:35"
+          },
+          {
+            "label": "_globalRiskParams",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_struct(RiskParameters)6226_storage",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:36"
+          },
+          {
+            "label": "_circuitBreakers",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_bytes32,t_struct(CircuitBreaker)6292_storage)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:39"
+          },
+          {
+            "label": "_flaggedAccounts",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:42"
+          },
+          {
+            "label": "_accountRiskScores",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:43"
+          },
+          {
+            "label": "_customPositionLimits",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_mapping(t_address,t_mapping(t_bytes32,t_uint256))",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:46"
+          },
+          {
+            "label": "_liquidationQueue",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:49"
+          },
+          {
+            "label": "_inLiquidationQueue",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:50"
+          },
+          {
+            "label": "_lastPrice",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:53"
+          },
+          {
+            "label": "_lastPriceTimestamp",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:54"
+          },
+          {
+            "label": "_periodVolume",
+            "offset": 0,
+            "slot": "20",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:55"
+          },
+          {
+            "label": "_periodVolumeTimestamp",
+            "offset": 0,
+            "slot": "21",
+            "type": "t_mapping(t_bytes32,t_uint256)",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:56"
+          },
+          {
+            "label": "_totalSystemExposure",
+            "offset": 0,
+            "slot": "22",
+            "type": "t_uint256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:59"
+          },
+          {
+            "label": "_systemDelta",
+            "offset": 0,
+            "slot": "23",
+            "type": "t_int256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:60"
+          },
+          {
+            "label": "_systemGamma",
+            "offset": 0,
+            "slot": "24",
+            "type": "t_int256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:61"
+          },
+          {
+            "label": "_systemTheta",
+            "offset": 0,
+            "slot": "25",
+            "type": "t_int256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:62"
+          },
+          {
+            "label": "_systemVega",
+            "offset": 0,
+            "slot": "26",
+            "type": "t_int256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:63"
+          },
+          {
+            "label": "varConfidenceLevel",
+            "offset": 0,
+            "slot": "27",
+            "type": "t_uint256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:66"
+          },
+          {
+            "label": "varLookbackPeriod",
+            "offset": 0,
+            "slot": "28",
+            "type": "t_uint256",
+            "contract": "RiskManager",
+            "src": "contracts/risk/RiskManager.sol:67"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ICollateralManager)5104": {
+            "label": "contract ICollateralManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOptionsEngine)5673": {
+            "label": "contract IOptionsEngine",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOracle)5844": {
+            "label": "contract IOracle",
+            "numberOfBytes": "20"
+          },
+          "t_int256": {
+            "label": "int256",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_bytes32,t_uint256))": {
+            "label": "mapping(address => mapping(bytes32 => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(CircuitBreaker)6292_storage)": {
+            "label": "mapping(bytes32 => struct IRiskManager.CircuitBreaker)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RiskParameters)6226_storage)": {
+            "label": "mapping(bytes32 => struct IRiskManager.RiskParameters)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_uint256)": {
+            "label": "mapping(bytes32 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(CircuitBreaker)6292_storage": {
+            "label": "struct IRiskManager.CircuitBreaker",
+            "members": [
+              {
+                "label": "priceChangeThreshold",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "volumeThreshold",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "timeWindow",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "cooldownPeriod",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "isActive",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "triggeredAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              }
+            ],
+            "numberOfBytes": "192"
+          },
+          "t_struct(RiskParameters)6226_storage": {
+            "label": "struct IRiskManager.RiskParameters",
+            "members": [
+              {
+                "label": "maxPositionSize",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "maxOpenInterest",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "maxDailyVolume",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "concentrationLimit",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "maxLeverage",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "marginCallThreshold",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "liquidationThreshold",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "maxSlippage",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              }
+            ],
+            "numberOfBytes": "256"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "bcb8cbcbc11e3186432229512915c9d00c0b4637c058d3932ab803e5c866a6fe": {
+      "address": "0x7cb4a254B05CfAd59533eDB91499728B17a24EB0",
+      "txHash": "0xde9d17867fd0eae3017abd233ce3679f3498883ef3dbe3ff978b204d37a76159",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "_proposals",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_uint256,t_struct(Proposal)3729_storage)",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:53"
+          },
+          {
+            "label": "_proposalCount",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:54"
+          },
+          {
+            "label": "systemConfig",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_struct(SystemConfig)3748_storage",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:57"
+          },
+          {
+            "label": "votingDelay",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:60"
+          },
+          {
+            "label": "votingPeriod",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:61"
+          },
+          {
+            "label": "proposalThreshold",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:62"
+          },
+          {
+            "label": "quorumVotes",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:63"
+          },
+          {
+            "label": "timelockDelay",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:64"
+          },
+          {
+            "label": "emergencyMode",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_bool",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:67"
+          },
+          {
+            "label": "emergencyAdmins",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:68"
+          },
+          {
+            "label": "protocolFeeRate",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_uint256",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:71"
+          },
+          {
+            "label": "feeCollector",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_address",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:72"
+          },
+          {
+            "label": "authorizedOperators",
+            "offset": 0,
+            "slot": "20",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+            "contract": "OptionsGovernance",
+            "src": "contracts/governance/OptionsGovernance.sol:75"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_bytes_storage)dyn_storage": {
+            "label": "bytes[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes_storage": {
+            "label": "bytes",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Proposal)3729_storage)": {
+            "label": "mapping(uint256 => struct OptionsGovernance.Proposal)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Proposal)3729_storage": {
+            "label": "struct OptionsGovernance.Proposal",
+            "members": [
+              {
+                "label": "id",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "proposer",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "targets",
+                "type": "t_array(t_address)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "values",
+                "type": "t_array(t_uint256)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "calldatas",
+                "type": "t_array(t_bytes_storage)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "description",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "forVotes",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "againstVotes",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "executed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "10"
+              },
+              {
+                "label": "canceled",
+                "type": "t_bool",
+                "offset": 1,
+                "slot": "10"
+              },
+              {
+                "label": "hasVoted",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "11"
+              }
+            ],
+            "numberOfBytes": "384"
+          },
+          "t_struct(SystemConfig)3748_storage": {
+            "label": "struct OptionsGovernance.SystemConfig",
+            "members": [
+              {
+                "label": "priceOracle",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "volatilityOracle",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "tokenRegistry",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "collateralManager",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "optionsEngine",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "orderBook",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "liquidityPool",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "settlementEngine",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "riskManager",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "8"
+              }
+            ],
+            "numberOfBytes": "288"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "11abb48ffd8740245e050d3bc344d60b72e5f5c71de5be68010df89b20e28c98": {
+      "address": "0x37D803a5B5E3435A85d8b48402f6C5ED812b4e83",
+      "txHash": "0xbd80984cfb6fcf0cfff02d16f51b728e540ec656c15ae0058080558779bb45fb",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "optionsEngine",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:31"
+          },
+          {
+            "label": "orderBook",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:32"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:33"
+          },
+          {
+            "label": "riskManager",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:34"
+          },
+          {
+            "label": "settlementEngine",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:35"
+          },
+          {
+            "label": "liquidityPool",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:36"
+          },
+          {
+            "label": "priceOracle",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:37"
+          },
+          {
+            "label": "tokenRegistry",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_address",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:38"
+          },
+          {
+            "label": "autoExerciseEnabled",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:41"
+          },
+          {
+            "label": "maxSlippageSetting",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:42"
+          },
+          {
+            "label": "totalTradesExecuted",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:45"
+          },
+          {
+            "label": "totalVolumeTraded",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "OptionsController",
+            "src": "contracts/core/OptionsController.sol:46"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "7a341df1232e6160a666428ee161754371c3033d239b19d9d2da3aaf50767eb6": {
+      "address": "0xAc2FC0288Fe8fBFf8C9317Fa3D77ECD7a724E145",
+      "txHash": "0x9aa88d3502ebed111599e5282601650f83e30b74cbdc8b50a229b5feed510e72",
+      "layout": {
+        "solcVersion": "0.8.27",
+        "storage": [
+          {
+            "label": "optionsEngine",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IOptionsEngine)2626",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:31"
+          },
+          {
+            "label": "collateralManager",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(ICollateralManager)2322",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:32"
+          },
+          {
+            "label": "_orders",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_mapping(t_uint256,t_struct(Order)2681_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:34"
+          },
+          {
+            "label": "_orderIdCounter",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:35"
+          },
+          {
+            "label": "_tradeIdCounter",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:36"
+          },
+          {
+            "label": "_bids",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:38"
+          },
+          {
+            "label": "_asks",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:39"
+          },
+          {
+            "label": "_bidPrices",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:40"
+          },
+          {
+            "label": "_askPrices",
+            "offset": 0,
+            "slot": "8",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:41"
+          },
+          {
+            "label": "_traderOrders",
+            "offset": 0,
+            "slot": "9",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:43"
+          },
+          {
+            "label": "_optionOrders",
+            "offset": 0,
+            "slot": "10",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:44"
+          },
+          {
+            "label": "_trades",
+            "offset": 0,
+            "slot": "11",
+            "type": "t_mapping(t_uint256,t_struct(Trade)2702_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:46"
+          },
+          {
+            "label": "_optionTrades",
+            "offset": 0,
+            "slot": "12",
+            "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:47"
+          },
+          {
+            "label": "_traderTrades",
+            "offset": 0,
+            "slot": "13",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:48"
+          },
+          {
+            "label": "_lastTradePrice",
+            "offset": 0,
+            "slot": "14",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:50"
+          },
+          {
+            "label": "_24hVolume",
+            "offset": 0,
+            "slot": "15",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:51"
+          },
+          {
+            "label": "_24hVolumeTimestamp",
+            "offset": 0,
+            "slot": "16",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:52"
+          },
+          {
+            "label": "_totalOpenInterest",
+            "offset": 0,
+            "slot": "17",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:53"
+          },
+          {
+            "label": "minOrderSize",
+            "offset": 0,
+            "slot": "18",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:55"
+          },
+          {
+            "label": "maxOrderSize",
+            "offset": 0,
+            "slot": "19",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:56"
+          },
+          {
+            "label": "makerFee",
+            "offset": 0,
+            "slot": "20",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:57"
+          },
+          {
+            "label": "takerFee",
+            "offset": 0,
+            "slot": "21",
+            "type": "t_uint256",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:58"
+          },
+          {
+            "label": "feeRecipient",
+            "offset": 0,
+            "slot": "22",
+            "type": "t_address",
+            "contract": "OrderBook",
+            "src": "contracts/orderbook/OrderBook.sol:59"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_bytes32,t_struct(RoleData)26_storage)": {
+            "label": "mapping(bytes32 => struct AccessControlUpgradeable.RoleData)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AccessControlStorage)36_storage": {
+            "label": "struct AccessControlUpgradeable.AccessControlStorage",
+            "members": [
+              {
+                "label": "_roles",
+                "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(InitializableStorage)147_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)298_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)362_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(RoleData)26_storage": {
+            "label": "struct AccessControlUpgradeable.RoleData",
+            "members": [
+              {
+                "label": "hasRole",
+                "type": "t_mapping(t_address,t_bool)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "adminRole",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "1"
+              }
+            ],
+            "numberOfBytes": "64"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ICollateralManager)2322": {
+            "label": "contract ICollateralManager",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IOptionsEngine)2626": {
+            "label": "contract IOptionsEngine",
+            "numberOfBytes": "20"
+          },
+          "t_enum(OrderSide)2637": {
+            "label": "enum IOrderBook.OrderSide",
+            "members": [
+              "BUY",
+              "SELL"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OrderStatus)2643": {
+            "label": "enum IOrderBook.OrderStatus",
+            "members": [
+              "OPEN",
+              "PARTIALLY_FILLED",
+              "FILLED",
+              "CANCELLED",
+              "EXPIRED"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(OrderType)2634": {
+            "label": "enum IOrderBook.OrderType",
+            "members": [
+              "MARKET",
+              "LIMIT",
+              "STOP",
+              "STOP_LIMIT"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(TimeInForce)2648": {
+            "label": "enum IOrderBook.TimeInForce",
+            "members": [
+              "GTC",
+              "IOC",
+              "FOK",
+              "GTD"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(address => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(uint256 => uint256[])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_array(t_uint256)dyn_storage))": {
+            "label": "mapping(uint256 => mapping(uint256 => uint256[]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Order)2681_storage)": {
+            "label": "mapping(uint256 => struct IOrderBook.Order)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Trade)2702_storage)": {
+            "label": "mapping(uint256 => struct IOrderBook.Trade)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(Order)2681_storage": {
+            "label": "struct IOrderBook.Order",
+            "members": [
+              {
+                "label": "orderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "trader",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "orderType",
+                "type": "t_enum(OrderType)2634",
+                "offset": 20,
+                "slot": "2"
+              },
+              {
+                "label": "side",
+                "type": "t_enum(OrderSide)2637",
+                "offset": 21,
+                "slot": "2"
+              },
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "filledQuantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "stopPrice",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "timeInForce",
+                "type": "t_enum(TimeInForce)2648",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "expiration",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "status",
+                "type": "t_enum(OrderStatus)2643",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "createdAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "10"
+              },
+              {
+                "label": "updatedAt",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "11"
+              }
+            ],
+            "numberOfBytes": "384"
+          },
+          "t_struct(Trade)2702_storage": {
+            "label": "struct IOrderBook.Trade",
+            "members": [
+              {
+                "label": "tradeId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "optionId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "buyOrderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "sellOrderId",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "buyer",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "seller",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "price",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "quantity",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "timestamp",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "tradeHash",
+                "type": "t_bytes32",
+                "offset": 0,
+                "slot": "9"
+              }
+            ],
+            "numberOfBytes": "320"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.AccessControl": [
+            {
+              "contract": "AccessControlUpgradeable",
+              "label": "_roles",
+              "type": "t_mapping(t_bytes32,t_struct(RoleData)26_storage)",
+              "src": "@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:62",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

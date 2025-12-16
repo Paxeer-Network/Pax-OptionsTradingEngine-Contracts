@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+lib/
+
+# Build outputs
+artifacts/
+cache/
+out/
+typechain-types/
+coverage/
+
+# Foundry
+broadcast/
+
+# IDE
+.idea/
+.vscode/
+
+# Misc
+*.env
+*.log
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Coverage
+coverage.json
+lcov.info

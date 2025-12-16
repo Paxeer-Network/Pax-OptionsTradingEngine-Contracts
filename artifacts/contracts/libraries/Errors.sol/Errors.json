@@ -1,0 +1,576 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "Errors",
+  "sourceName": "contracts/libraries/Errors.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "AssetAlreadyListed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "AssetDelisted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "AssetNotListed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "AssetNotSupported",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "AssignmentFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "AutoExerciseNotEnabled",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "CannotCloseShort",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "CircuitBreakerActive",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "CollateralLocked",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "CollateralNotAccepted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ConcentrationLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "DailyVolumeLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "DeadlineExpired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "DeliveryFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "DepositFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "DeviationTooHigh",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ExerciseWindowClosed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ExpirationTooFar",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ExpirationTooSoon",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ExposureLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "HeartbeatExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientBalance",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientCollateral",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientMargin",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientPoolLiquidity",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InsufficientPosition",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidContractSize",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidExpiration",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOptionStyle",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOptionType",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOrderPrice",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOrderQuantity",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOrderSide",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidOrderType",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidParameter",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidSettlementType",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidShareAmount",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidStrikePrice",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidTickSize",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LeverageLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LiquidationFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LiquidityLocked",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LongPositionRequired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MaintenanceMarginBreached",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MarginCallActive",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MarginLevelTooLow",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MarginRequirementNotMet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MaxUtilizationExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "MinLiquidityNotMet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotAdmin",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotGovernance",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotLiquidatable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotLiquidator",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotOperator",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotOracle",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotOrderOwner",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotPaused",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotPositionHolder",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotSettler",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotWithinTradingHours",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OpenInterestLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OptionAlreadyExercised",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OptionExpired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OptionNotExercisable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OptionNotExpired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OptionNotFound",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OracleNodeNotAuthorized",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OracleNotSet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OrderAlreadyCancelled",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OrderAlreadyFilled",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OrderExpired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OrderNotCancellable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "OrderNotFound",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "Paused",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PoolCapacityExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PoolNotActive",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PositionAlreadyClosed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PositionLimitExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PositionLocked",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PositionNotFound",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PositionNotUnlocked",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PriceAboveMaximum",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PriceBelowMinimum",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PriceInvalid",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PriceNotPositive",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "PriceStale",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "Reentrancy",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RiskCheckFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RoleAlreadyGranted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RoleNotGranted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "RoundNotComplete",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SelfTradingNotAllowed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SeriesNotActive",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SeriesNotFound",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SettlementAlreadyProcessed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SettlementFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SettlementNotFound",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SettlementPriceNotSet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SharesNotAvailable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ShortPositionRequired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SignatureExpired",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SignatureInvalid",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "SlippageExceeded",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "StrikeNotAvailable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TradeSizeTooLarge",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TradeSizeTooSmall",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TradingHalted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TransferFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "Unauthorized",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "WithdrawalExceedsAvailable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "WithdrawalFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ZeroAddress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ZeroAmount",
+      "type": "error"
+    }
+  ],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220109c962849f0c3a6e1fd19593ab86909baae3a2b45ffd52d1178a49d0f59072b64736f6c634300081b0033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220109c962849f0c3a6e1fd19593ab86909baae3a2b45ffd52d1178a49d0f59072b64736f6c634300081b0033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
